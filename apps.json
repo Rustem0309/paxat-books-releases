@@ -19,6 +19,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.3",
+          "buildVersion": "3",
+          "date": "2026-12-14T07:36:12Z",
+          "localizedDescription": "Друзья: новая вкладка — поиск по имени, подписки, лента книг друзей, их полки и топ‑3. Исправлена синхронизация полок: обязательно обновитесь, прежде чем входить в аккаунт.",
+          "downloadURL": "https://github.com/Rustem0309/paxat-books-releases/releases/download/v0.3-3/PAXATBooks.ipa",
+          "size": 7471027,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.2",
           "buildVersion": "2",
           "date": "2026-12-14T07:18:50Z",
