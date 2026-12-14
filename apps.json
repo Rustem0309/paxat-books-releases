@@ -19,6 +19,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.4",
+          "buildVersion": "4",
+          "date": "2026-12-14T08:35:16Z",
+          "localizedDescription": "Комиксы и манга: в «Поиске» новый переключатель. Мангу ищем в Shikimori, комиксы в Comic Vine; на полку можно положить всю серию или отдельные тома и выпуски.",
+          "downloadURL": "https://github.com/Rustem0309/paxat-books-releases/releases/download/v0.4-4/PAXATBooks.ipa",
+          "size": 7626249,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.3",
           "buildVersion": "3",
           "date": "2026-12-14T07:36:12Z",
