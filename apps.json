@@ -1,0 +1,40 @@
+{
+  "name": "PAXAT books",
+  "identifier": "com.paxat.books.source",
+  "subtitle": "Книжные полки и читалка",
+  "description": "Версии приложения PAXAT books для AltStore.",
+  "iconURL": "https://raw.githubusercontent.com/Rustem0309/paxat-books-releases/main/icon.png",
+  "website": "https://github.com/Rustem0309/paxat-books-releases",
+  "tintColor": "#E8835A",
+  "apps": [
+    {
+      "name": "PAXAT books",
+      "bundleIdentifier": "com.paxat.books",
+      "developerName": "PAXAT",
+      "subtitle": "Книжные полки и читалка",
+      "localizedDescription": "Свои полки, оценки от 1 до 10 и топ‑3 любимых книг. Поиск книг по названию, автору и штрихкоду ISBN в нескольких каталогах. Читалка для PDF, EPUB, Kindle и комиксов. Аккаунт хранит полки на сервере.",
+      "iconURL": "https://raw.githubusercontent.com/Rustem0309/paxat-books-releases/main/icon.png",
+      "tintColor": "#E8835A",
+      "category": "lifestyle",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.2",
+          "buildVersion": "2",
+          "date": "2026-12-14T07:18:50Z",
+          "localizedDescription": "Аккаунт: полки, оценки и топ‑3 сохраняются на сервере и переносятся на другой телефон. Комиксы и манга (CBZ) в читалке. Новые версии теперь приходят через AltStore, а приложение подсказывает, когда вышла новая.",
+          "downloadURL": "https://github.com/Rustem0309/paxat-books-releases/releases/download/v0.2-2/PAXATBooks.ipa",
+          "size": 7320204,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Камера нужна, чтобы считать штрихкод ISBN с обложки книги."
+        }
+      }
+    }
+  ],
+  "news": []
+}
