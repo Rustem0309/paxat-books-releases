@@ -19,6 +19,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.5",
+          "buildVersion": "5",
+          "date": "2026-12-18T13:49:58Z",
+          "localizedDescription": "Комиксы и манга на русском: издания с обложками и описаниями, комиксы находятся по русским названиям. Напоминание за день до того, как приложение нужно обновить в AltStore: нажмите «Напомнить» в «Мои книги».",
+          "downloadURL": "https://github.com/Rustem0309/paxat-books-releases/releases/download/v0.5-5/PAXATBooks.ipa",
+          "size": 7739242,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.4",
           "buildVersion": "4",
           "date": "2026-12-14T08:35:16Z",
